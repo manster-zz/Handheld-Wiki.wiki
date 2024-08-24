@@ -1,1 +1,1 @@
-Welcome to the Handheld Wiki!
+Hello there! What's up?
